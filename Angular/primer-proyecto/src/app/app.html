@@ -1,0 +1,17 @@
+<h1>{{ titulo }}</h1>
+
+<p>Valor actual: {{ contador }}</p>
+
+<div class="cajafuera">
+<button (click)="incrementar()">+1</button>
+<button (click)="decrementar()">-1</button>
+<button (click)="reiniciar()">Reiniciar</button>
+</div>
+@if (contador > 0) {
+  <p>El contador es positivo.</p>
+} @else if (contador < 0) {
+  <p>El contador es negativo.</p>
+} @else {
+  <p>El contador vale cero.</p>
+}
+

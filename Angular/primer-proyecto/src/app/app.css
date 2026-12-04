@@ -1,0 +1,9 @@
+.cajafuera {
+    display: flex;
+    border: solid black 1px;
+    width: 200px;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    background-color: lightblue;
+}
